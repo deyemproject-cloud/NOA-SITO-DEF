@@ -7,7 +7,7 @@
 ---
 
 Fonte: https://www.noapavia.it/chi-siamo/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Chi siamo
 Le persone di NOA
@@ -154,7 +154,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/domande-frequenti/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Domande frequenti
 Tutte le risposte
@@ -729,7 +729,7 @@ Scrivici su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/dove-siamo/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Dove siamo
 Vieni a trovarci
@@ -809,7 +809,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/epilazione-laser-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Epilazione laser a Pavia
 Epilazione progressiva
@@ -983,7 +983,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/epilazione-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Epilazione a Pavia
 Cera a bassa temperatura
@@ -1213,7 +1213,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Chi Siamo
 
@@ -1286,12 +1286,6 @@ scorri
 
 Massaggi professionali Maderoterapia Sauna & Spa
 Nail spa Epilazione Radiofrequenza
-
-Prossimo evento · 5 novembre
-
-## Giornata a porte aperte UNIQA
-
-Il 5 novembre 2026 ti aspettiamo da NOA, in Via San Pietro in Verzolo 15 a Pavia, per conoscere i trattamenti anti macchia, anti rughe e le vitamine monodose UNIQA Pea Cosmetics: in omaggio un trattamento UNIQA pensato per te. Posti limitati: prenota al 347 566 4504 o su WhatsApp .
 
 «La bellezza comincia
 nel momento in cui
@@ -1648,7 +1642,7 @@ WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/listino.html
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Listino prezzi
 Il nostro menù
@@ -1956,7 +1950,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/maderoterapia-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Maderoterapia a Pavia
 Il trattamento firma di NOA
@@ -2151,7 +2145,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/manicure-pedicure-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Manicure e pedicure a Pavia
 Nail spa
@@ -2371,7 +2365,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/massaggi-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Massaggi a Pavia
 Il cuore di NOA
@@ -2695,7 +2689,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/massaggio-gravidanza-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Massaggi a Pavia / Massaggio in gravidanza
 Il lettino che ti lascia stare a pancia in giù
@@ -2879,7 +2873,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/sauna-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Sauna a Pavia
 Spa & benessere
@@ -3054,7 +3048,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/servizi-estetici-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Servizi estetici
 Solo estetica, senza massaggi
@@ -3306,7 +3300,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/trattamenti-corpo-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Trattamenti corpo a Pavia
 Corpo & silhouette
@@ -3520,7 +3514,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/trattamenti-viso-pavia/
-Aggiornata: 2026-11-02
+Aggiornata: 2026-11-11
 
 Home / Trattamenti viso a Pavia
 Viso & estetica avanzata

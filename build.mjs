@@ -428,7 +428,7 @@ function buildPage(file) {
   if (meta.landing) {
     /* Landing per annunci: nessun menu che porti via la visitatrice; restano barra Chiama/WhatsApp, consenso e conteggio. */
     header = `<div class="island-wrap"><header class="island" id="island">
-    <a class="brand" href="/massaggio-gravidanza-pavia/" aria-label="NOA Beauty &amp; Wellness"><img src="/assets/logo-oro.png" alt="NOA Beauty &amp; Wellness" width="1600" height="1080"></a>
+    <a class="brand" href="/massaggio-gravidanza-pavia/" aria-label="NOA Beauty &amp; Wellness"><img src="/assets/logo-oro.webp" alt="NOA Beauty &amp; Wellness" width="520" height="351"></a>
     <a class="btn-prenota" href="https://wa.me/393475664504?text=Ciao%20NOA!%20Vorrei%20prenotare%20un%20massaggio%20in%20gravidanza" target="_blank" rel="noopener">Prenota</a>
   </header></div>`;
     const tail = footer.slice(footer.indexOf('<div class="consenso"'));
