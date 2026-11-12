@@ -1,0 +1,124 @@
+<!--META
+{
+  "url": "/prenota/",
+  "title": "Prenota online da NOA a Pavia | Massaggi, estetica, sauna e Spa di coppia",
+  "description": "Richiedi il tuo appuntamento da NOA Beauty & Wellness a Pavia: scegli trattamento, giorno e orario. Antonio o Vitalia ti confermano l'orario.",
+  "priority": "0.6",
+  "nav": []
+}
+META-->
+<header class="listino-hero">
+  <div class="hero-bg" aria-hidden="true"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+  <div class="container">
+    <span class="eyebrow">Pavia · Via San Pietro in Verzolo 15</span>
+    <h1 class="title">Prenota il tuo <em>appuntamento</em></h1>
+    <p class="lead">Scegli trattamento, giorno e orario tra quelli liberi: Antonio o Vitalia ti rispondono per confermare. Aperti lunedì–venerdì 9–19, sabato 9–12:30.</p>
+  </div>
+</header>
+
+<main class="menu-wrap">
+  <section class="menu-section">
+    <form id="form-prenota" class="reveal" novalidate style="max-width:560px;margin:0 auto;display:grid;gap:14px;text-align:left">
+      <label>Nome e cognome<input name="nome" required minlength="2" maxlength="80" autocomplete="name" style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit"></label>
+      <label>Telefono (per la conferma)<input name="telefono" type="tel" required minlength="6" maxlength="20" autocomplete="tel" inputmode="tel" style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit"></label>
+      <label>Email (facoltativa)<input name="email" type="email" maxlength="120" autocomplete="email" style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit"></label>
+      <label>Trattamento
+        <select name="trattamento" required style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit;background:#fff">
+          <option value="">Scegli…</option>
+          <optgroup label="Massaggi">
+            <option>Massaggio rilassante</option>
+            <option>Massaggio decontratturante</option>
+            <option>Massaggio in gravidanza</option>
+            <option>Linfodrenaggio</option>
+            <option>Maderoterapia</option>
+            <option>Hot Stone Massage</option>
+          </optgroup>
+          <optgroup label="Spa">
+            <option>Sauna</option>
+            <option>Spa di coppia: sauna per due</option>
+            <option>Spa di coppia: massaggio in due cabine</option>
+          </optgroup>
+          <optgroup label="Estetica">
+            <option>Trattamento viso</option>
+            <option>Epilazione laser progressiva (Laser Diodo 808)</option>
+            <option>Manicure / pedicure</option>
+            <option>Altro / non so ancora</option>
+          </optgroup>
+        </select>
+      </label>
+      <label>Per quante persone
+        <select name="persone" style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit;background:#fff"><option value="1">1 persona</option><option value="2">2 persone (coppia)</option></select>
+      </label>
+      <label>Giorno preferito<input name="data_preferita" type="date" required style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit"></label>
+      <label>Orario disponibile
+        <select name="ora" required disabled style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit;background:#fff"><option value="">Scegli prima trattamento e giorno</option></select>
+      </label>
+      <p id="info-orari" class="piccolo" style="margin:-6px 0 0;font-size:.85rem"></p>
+      <label>Note (facoltative: settimana di gravidanza, richieste…)<textarea name="note" maxlength="500" rows="3" style="width:100%;padding:12px;border:1.5px solid #D29C90;border-radius:12px;font:inherit"></textarea></label>
+      <input name="sito_web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;opacity:0">
+      <label style="display:flex;gap:10px;align-items:flex-start;font-size:.9rem"><input type="checkbox" name="consenso" required style="margin-top:4px">Acconsento al trattamento dei miei dati per essere ricontattata e confermare l'appuntamento.</label>
+      <button class="btn btn-primary" type="submit" id="invia-prenota">Invia la richiesta</button>
+      <p id="esito-prenota" role="status" style="margin:0;font-weight:600"></p>
+      <p style="margin:0;font-size:.9rem">Preferisci WhatsApp? <a href="https://wa.me/393475664504?text=Ciao%20NOA!%20Vorrei%20prenotare%20un%20appuntamento" target="_blank" rel="noopener">Scrivici qui</a> oppure chiama il <a href="tel:+393475664504">347 566 4504</a>.</p>
+    </form>
+  </section>
+</main>
+
+<script>
+(function () {
+  var API = "https://elena-puccio-apps.agentfactory.site/dashboard-noa/prenota/disponibilita";
+  var URL_API = "https://kwfvuyftipfxqtioqmvh.supabase.co/rest/v1/noa_richieste_prenotazione";
+  var KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt3ZnZ1eWZ0aXBmeHF0aW9xbXZoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE3NzA5ODAsImV4cCI6MjA5NzM0Njk4MH0.mPk5Lw-_UaP5RBVtkdoBW7HDBOfnMBXI7cpeYT7xCKQ";
+  /* durata in minuti per trattamento; persone fissate dalla Spa di coppia */
+  var DURATA = { 'Sauna': 30, 'Spa di coppia: sauna per due': 30, 'Epilazione laser progressiva (Laser Diodo 808)': 30 };
+  var f = document.getElementById('form-prenota');
+  var esito = document.getElementById('esito-prenota');
+  var btn = document.getElementById('invia-prenota');
+  var info = document.getElementById('info-orari');
+  var d = new Date(); d.setDate(d.getDate() + 1);
+  function iso(x) { return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); }
+  f.data_preferita.min = iso(d);
+  var max = new Date(); max.setDate(max.getDate() + 110); f.data_preferita.max = iso(max);
+  function msg(t, ok) { esito.textContent = t; esito.style.color = ok ? '#2f6b3f' : '#a33'; }
+  function persone() { return f.trattamento.value.indexOf('Spa di coppia') === 0 ? 2 : parseInt(f.persone.value, 10); }
+  function carica() {
+    f.ora.innerHTML = '<option value="">Scegli prima trattamento e giorno</option>'; f.ora.disabled = true; info.textContent = '';
+    if (!f.trattamento.value || !f.data_preferita.value) return;
+    var g = new Date(f.data_preferita.value + 'T12:00:00').getDay();
+    if (g === 0) { info.textContent = 'La domenica siamo chiusi: scegli un altro giorno.'; return; }
+    var dur = DURATA[f.trattamento.value] || 60;
+    f.ora.innerHTML = '<option value="">Carico gli orari…</option>';
+    fetch(API + '?giorno=' + f.data_preferita.value + '&durata=' + dur + '&persone=' + persone())
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        if (!j.slot.length) { f.ora.innerHTML = '<option value="">Nessun orario libero</option>'; info.textContent = 'Quel giorno è pieno: prova un altro giorno o scrivici su WhatsApp.'; return; }
+        f.ora.innerHTML = '<option value="">Scegli l\'orario…</option>' + j.slot.map(function (o) { return '<option>' + o + '</option>'; }).join('');
+        f.ora.disabled = false;
+      })
+      .catch(function () { f.ora.innerHTML = '<option value="">Orari non disponibili</option>'; info.textContent = 'Non riusciamo a mostrarti gli orari: scrivici su WhatsApp al 347 566 4504.'; });
+  }
+  f.trattamento.addEventListener('change', carica);
+  f.persone.addEventListener('change', carica);
+  f.data_preferita.addEventListener('change', carica);
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (f.sito_web.value) return;
+    if (!f.nome.value.trim() || f.telefono.value.replace(/\D/g, '').length < 6 || !f.trattamento.value || !f.data_preferita.value || !f.ora.value) { msg('Controlla nome, telefono, trattamento, giorno e orario.', false); return; }
+    if (!f.consenso.checked) { msg('Serve il consenso al trattamento dei dati.', false); return; }
+    btn.disabled = true; msg('Invio in corso…', true);
+    var corpo = {
+      nome: f.nome.value.trim(), telefono: f.telefono.value.trim(), email: f.email.value.trim() || null,
+      trattamento: f.trattamento.value, data_preferita: f.data_preferita.value, fascia: 'qualsiasi', ora_preferita: f.ora.value,
+      persone: persone(), note: f.note.value.trim() || null, consenso_privacy: true
+    };
+    fetch(URL_API, { method: 'POST', headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' }, body: JSON.stringify(corpo) })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        try { gtag('event', 'conversion', {send_to: CONV['wa']}); } catch (e) {}
+        f.reset(); carica(); msg("Richiesta inviata! Ti scriviamo o ti chiamiamo presto per confermare l'orario.", true);
+      })
+      .catch(function () { msg('Non siamo riusciti a inviare la richiesta. Scrivici su WhatsApp al 347 566 4504.', false); })
+      .finally(function () { btn.disabled = false; });
+  });
+})();
+</script>

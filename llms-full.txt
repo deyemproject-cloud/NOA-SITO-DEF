@@ -7,7 +7,7 @@
 ---
 
 Fonte: https://www.noapavia.it/chi-siamo/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Chi siamo
 Le persone di NOA
@@ -154,7 +154,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/domande-frequenti/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Domande frequenti
 Tutte le risposte
@@ -729,7 +729,7 @@ Scrivici su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/dove-siamo/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Dove siamo
 Vieni a trovarci
@@ -809,7 +809,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/epilazione-laser-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Epilazione laser a Pavia
 Epilazione progressiva
@@ -983,7 +983,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/epilazione-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Epilazione a Pavia
 Cera a bassa temperatura
@@ -1213,7 +1213,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Chi Siamo
 
@@ -1642,7 +1642,7 @@ WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/listino.html
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Listino prezzi
 Il nostro menù
@@ -1950,7 +1950,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/maderoterapia-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Maderoterapia a Pavia
 Il trattamento firma di NOA
@@ -2145,7 +2145,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/manicure-pedicure-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Manicure e pedicure a Pavia
 Nail spa
@@ -2365,7 +2365,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/massaggi-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Massaggi a Pavia
 Il cuore di NOA
@@ -2689,7 +2689,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/massaggio-gravidanza-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Massaggi a Pavia / Massaggio in gravidanza
 Il lettino che ti lascia stare a pancia in giù
@@ -2872,8 +2872,56 @@ Prenota su WhatsApp
 
 ---
 
+Fonte: https://www.noapavia.it/prenota/
+Aggiornata: 2026-11-12
+
+Pavia · Via San Pietro in Verzolo 15
+
+# Prenota il tuo appuntamento
+
+Scegli trattamento, giorno e orario tra quelli liberi: Antonio o Vitalia ti rispondono per confermare. Aperti lunedì–venerdì 9–19, sabato 9–12:30.
+
+Nome e cognome
+Telefono (per la conferma)
+Email (facoltativa)
+Trattamento
+
+Scegli…
+
+Massaggio rilassante
+Massaggio decontratturante
+Massaggio in gravidanza
+Linfodrenaggio
+Maderoterapia
+Hot Stone Massage
+
+Sauna
+Spa di coppia: sauna per due
+Spa di coppia: massaggio in due cabine
+
+Trattamento viso
+Epilazione laser progressiva (Laser Diodo 808)
+Manicure / pedicure
+Altro / non so ancora
+
+Per quante persone
+1 persona 2 persone (coppia)
+
+Giorno preferito
+Orario disponibile
+Scegli prima trattamento e giorno
+
+Note (facoltative: settimana di gravidanza, richieste…)
+
+Acconsento al trattamento dei miei dati per essere ricontattata e confermare l'appuntamento.
+Invia la richiesta
+
+Preferisci WhatsApp? Scrivici qui oppure chiama il 347 566 4504 .
+
+---
+
 Fonte: https://www.noapavia.it/sauna-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Sauna a Pavia
 Spa & benessere
@@ -3048,7 +3096,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/servizi-estetici-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Servizi estetici
 Solo estetica, senza massaggi
@@ -3300,7 +3348,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/trattamenti-corpo-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Trattamenti corpo a Pavia
 Corpo & silhouette
@@ -3514,7 +3562,7 @@ Prenota su WhatsApp
 ---
 
 Fonte: https://www.noapavia.it/trattamenti-viso-pavia/
-Aggiornata: 2026-11-11
+Aggiornata: 2026-11-12
 
 Home / Trattamenti viso a Pavia
 Viso & estetica avanzata
