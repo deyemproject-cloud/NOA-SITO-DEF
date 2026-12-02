@@ -36,12 +36,13 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('consent', 'default', {ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
-try { if (localStorage.getItem('noa_consenso') === 'si') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted'}); } catch (e) {}
+try { if (localStorage.getItem('noa_consenso') === 'si') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', analytics_storage: 'granted'}); } catch (e) {}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17941088527"></script>
 <script>
 gtag('js', new Date());
 gtag('config', 'AW-17941088527');
+gtag('config', 'G-8QTLDCPMW8');
 var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhRCI3RhJQdEI-S_epC', prenota: 'AW-17941088527/xuIICM_21MMdEI-S_epC'};
 </script>
 <!-- Umami Cloud: niente cookie, niente banner. -->

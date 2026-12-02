@@ -39,12 +39,13 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('consent', 'default', {ad_storage: 'denied', analytics_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
-try { if (localStorage.getItem('noa_consenso') === 'si') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted'}); } catch (e) {}
+try { if (localStorage.getItem('noa_consenso') === 'si') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', analytics_storage: 'granted'}); } catch (e) {}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17941088527"></script>
 <script>
 gtag('js', new Date());
 gtag('config', 'AW-17941088527');
+gtag('config', 'G-8QTLDCPMW8');
 var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhRCI3RhJQdEI-S_epC', prenota: 'AW-17941088527/xuIICM_21MMdEI-S_epC'};
 </script>
 <!-- Umami Cloud: niente cookie, niente banner. -->
@@ -827,8 +828,8 @@ var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhR
   </div>
 </footer>
 
-<div class="consenso" id="consenso" role="dialog" aria-label="Cookie di Google Ads">
-  Usiamo un cookie di Google Ads solo per capire quante persone ci contattano dagli annunci. Nessun altro tracciamento.
+<div class="consenso" id="consenso" role="dialog" aria-label="Cookie di Google">
+  Usiamo i cookie di Google (Ads e Analytics) solo per capire quante persone ci contattano e come usano il sito. Nessun altro tracciamento.
   <div class="azioni"><button class="si" type="button" data-scelta="si">Accetto</button><button type="button" data-scelta="no">No, grazie</button></div>
 </div>
 <script>
@@ -848,7 +849,7 @@ var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhR
     b.addEventListener('click', function () {
       var v = b.getAttribute('data-scelta');
       try { localStorage.setItem('noa_consenso', v); } catch (e) {}
-      if (v === 'si') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted'});
+      if (v === 'si') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', analytics_storage: 'granted'});
       box.style.display = 'none';
     });
   });
