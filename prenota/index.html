@@ -45,7 +45,7 @@ try { if (localStorage.getItem('noa_consenso') === 'si') gtag('consent', 'update
 <script>
 gtag('js', new Date());
 gtag('config', 'AW-17941088527');
-var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhRCI3RhJQdEI-S_epC'};
+var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhRCI3RhJQdEI-S_epC', prenota: 'AW-17941088527/xuIICM_21MMdEI-S_epC'};
 </script>
 <!-- Umami Cloud: niente cookie, niente banner. -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="b78975b6-9be3-444b-a92d-a0d5e995b12f"></script>
@@ -273,7 +273,7 @@ var CONV = {wa: 'AW-17941088527/qGgxCIrRhJQdEI-S_epC', tel: 'AW-17941088527/4PhR
     fetch(URL_API, { method: 'POST', headers: { 'apikey': KEY, 'Authorization': 'Bearer ' + KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' }, body: JSON.stringify(corpo) })
       .then(function (r) {
         if (!r.ok) throw new Error(r.status);
-        try { gtag('event', 'conversion', {send_to: CONV['wa']}); } catch (e) {}
+        try { gtag('event', 'conversion', {send_to: CONV['prenota']}); } catch (e) {}
         f.reset(); carica(); msg("Richiesta inviata! Ti scriviamo o ti chiamiamo presto per confermare l'orario.", true);
       })
       .catch(function () { msg('Non siamo riusciti a inviare la richiesta. Scrivici su WhatsApp al 347 566 4504.', false); })
