@@ -34,6 +34,7 @@ const BIZ = {
   region: 'PV',
   country: 'IT',
   instagram: 'https://www.instagram.com/noa.pavia/',
+  facebook: 'https://www.facebook.com/1079247101928208',
   // Recensioni Treatwell, già visibili in home (requisito per aggregateRating)
   rating: { value: '4.8', count: '48' },
   // Pin del profilo Google Maps (maps.app.goo.gl/kqCbz2W3AeWZCFyZA), 2026-08-05.
@@ -118,7 +119,7 @@ function localBusiness(catalog) {
       opens: o.open,
       closes: o.close,
     })),
-    sameAs: [BIZ.instagram, BIZ.maps],
+    sameAs: [BIZ.instagram, BIZ.facebook, BIZ.maps],
     hasMap: BIZ.maps,
     foundingDate: BIZ.foundingDate,
     employee: PEOPLE.map(pp => ({ '@id': `${SITE}/chi-siamo/#${pp.id}` })),
